@@ -1,1 +1,1 @@
-# VGG16-DepthReduction
+VGG16 Depth Reduction Research Repository
